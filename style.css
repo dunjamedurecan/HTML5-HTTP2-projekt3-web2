@@ -1,0 +1,16 @@
+html,body{
+    margin:0;
+    padding: 0;
+    height: 100%;
+    background-color: #222;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#gameCanvas{
+    background-color: black;
+    border:5px solid white;
+    display:block
+}
